@@ -6,5 +6,5 @@ services:
     startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --timeout 120 --workers 1
     envVars:
       - key: GDRIVE_FILE_ID
-        value: YOUR_GOOGLE_DRIVE_FILE_ID_HERE
+        value: 1jI40Rd8qQGRrngP6ukKK0Xuqbf0ZTUyN
     plan: free
